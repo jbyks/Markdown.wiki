@@ -13,4 +13,4 @@ Online courses I have taken:
 - [x] [Learn to Git](https://try.github.io/levels/1/challenges/1)
 
 ### Collaborators
-@Ingelheim
+Mentioning @Ingelheim doesn't seem to work.
