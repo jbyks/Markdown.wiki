@@ -1,0 +1,14 @@
+## Goals
+
+This wiki describes the **reason why** I want to learn to code.  
+
+1. Gain more technical knowledge. Develop an understanding of new technologies and evolutions in software development.
+2. Be able to develop prototypes of ideas myself.
+3. Be part of a community of developers.
+
+## Progress so far
+
+Online courses I have taken:
+[x] `hhttps://rubymonk.com/learning/books/1-ruby-primer`
+[x] `https://try.github.io/levels/1/challenges/1`
+
