@@ -9,6 +9,6 @@ This wiki describes the **reason why** I want to learn to code.
 ## Progress so far
 
 Online courses I have taken:
-[x] `hhttps://rubymonk.com/learning/books/1-ruby-primer`
-[x] `https://try.github.io/levels/1/challenges/1`
+[x] `Ruby Primer`(https://rubymonk.com/learning/books/1-ruby-primer)
+[x] `Learn to Git`(https://try.github.io/levels/1/challenges/1)
 
